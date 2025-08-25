@@ -1,0 +1,35 @@
+# =========================================
+# CodeIgniter 3 .gitignore
+# =========================================
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Composer dependencies
+/vendor/
+composer.lock
+composer.phar
+
+# Cache & Logs
+/application/cache/*
+!/application/cache/index.html
+/application/logs/*
+!/application/logs/index.html
+
+# User uploads (kalau ada folder uploads)
+uploads/*
+!uploads/index.html
+
+
+# Node / frontend (kalau kamu pakai npm/yarn di assets)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# System
+/system/core/CodeIgniter.php
